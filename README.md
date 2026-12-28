@@ -30,14 +30,12 @@
   </tr>
 </table>
 
-## 🛠️ About
-
 I make desktop extensions, small tools and experiments, then share them on Instagram.
 
-## 🐞 Found a bug?
+## Found a bug?
 
 Open an issue in that project's repo with your distro, desktop version and a screenshot.
 
-## 💬 Want something?
+## Want something?
 
 DM me on [Instagram](https://instagram.com/two.bit.pixel).
