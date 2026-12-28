@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="https://raw.githubusercontent.com/two-bit-pixel/.github/main/profile/images/golden-clock.png" width="260" alt="Golden Clock"><br>
+      <img src="cover.png" width="260" alt="Golden Clock"><br>
       <b>Golden Clock</b><br>
       <a href="https://github.com/two-bit-pixel/golden-clock"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
