@@ -10,14 +10,14 @@
 
 ---
 
-## ✨ Projects
+## Extensions
 
 <table>
   <tr>
     <td align="center" width="33%">
       <img src="cover.png" width="160" alt="Golden Clock"><br>
       <b>Golden Clock</b><br>
-      <a href="https://github.com/two-bit-pixel/golden-clock"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://github.com/anu-env/golden-clock"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
     <!-- <td align="center" width="33%">
       <img src="https://raw.githubusercontent.com/two-bit-pixel/.github/main/profile/images/project-2.png" width="260" alt="Project 2"><br>
