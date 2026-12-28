@@ -8,8 +8,6 @@
 
 </div>
 
----
-
 ## Extensions
 
 <table>
@@ -31,8 +29,6 @@
     </td> -->
   </tr>
 </table>
-
----
 
 ## 🛠️ About
 
