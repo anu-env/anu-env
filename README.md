@@ -19,7 +19,7 @@
       <b>Golden Clock</b><br>
       <a href="https://github.com/two-bit-pixel/golden-clock"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
-    <td align="center" width="33%">
+    <!-- <td align="center" width="33%">
       <img src="https://raw.githubusercontent.com/two-bit-pixel/.github/main/profile/images/project-2.png" width="260" alt="Project 2"><br>
       <b>Project 2</b><br>
       <a href="https://github.com/two-bit-pixel/project-2"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
@@ -28,7 +28,7 @@
       <img src="https://raw.githubusercontent.com/two-bit-pixel/.github/main/profile/images/project-3.png" width="260" alt="Project 3"><br>
       <b>Project 3</b><br>
       <a href="https://github.com/two-bit-pixel/project-3"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
-    </td>
+    </td> -->
   </tr>
 </table>
 
